@@ -4,24 +4,24 @@ This project presented an opportunity to build something **full-stack** from scr
 
 ### Application
 
-- [Flask]() - for a "restish" API that talks JSON with the client-side app
-- [React]() - componentization of frontend elements
-- [Redux]() - client-side state management
-- [npm]() - to manage JavaScript dependencies
-- [ES6]() - modern javascript
-- [HTML5]() - modern HTML
-- [Babel]() - to transpile ES6 for broader compatibility
-- [webpack]() - minification
+- [Flask](/carawarner/pantheon-demo/wiki/Flask) - for a "restish" API that talks JSON with the client-side app
+- [React](/carawarner/pantheon-demo/wiki/React) - componentization of frontend elements
+- [Redux](/carawarner/pantheon-demo/wiki/Redux) - client-side state management
+- [npm](/carawarner/pantheon-demo/wiki/npm) - to manage JavaScript dependencies
+- [ES6](/carawarner/pantheon-demo/wiki/ES6) - modern javascript
+- [HTML5](/carawarner/pantheon-demo/wiki/HTML5) - modern HTML
+- [Babel](/carawarner/pantheon-demo/wiki/babel) - to transpile ES6 for broader compatibility
+- [webpack](/carawarner/pantheon-demo/wiki/webpack) - minification
 
 ### Deployment & Routing
 
-- [nginx]() - a reverse http proxy for the Flask microservices, static files, and webpack bundles
-- [docker]() - to deploy different pieces
-- [docker-compose]() - for development
-- [puppet]() - for production
+- [nginx](/carawarner/pantheon-demo/wiki/nginx) - a reverse http proxy for the Flask microservices, static files, and webpack bundles
+- [docker](/carawarner/pantheon-demo/wiki/docker) - to deploy different pieces
+- [docker-compose](/carawarner/pantheon-demo/wiki/docker-compose) - for development
+- [puppet](/carawarner/pantheon-demo/wiki/puppet) - for production
 
 ### Test Automation
 
-- [Karma]() - to run tests
-- [Mocha]() - a browser in which to run tests
-- [enzyme]() - a testing framework for React
+- [Karma](/carawarner/pantheon-demo/wiki/Karma) - to run tests
+- [Mocha](/carawarner/pantheon-demo/wiki/Mocha) - a browser in which to run tests
+- [enzyme](/carawarner/pantheon-demo/wiki/enzyme) - a testing framework for React
