@@ -1,6 +1,6 @@
 # The Pantheon Demo's Tech Stack
 
-This project presented an opportunity to build something **full-stack** from scratch. Inspired by [this post](https://www.bedjango.com/blog/how-to-build-web-app-react-redux-and-flask/) I used:
+This project presented an opportunity to build something **full-stack** from scratch. Note: the Pantheon Demo doesn't need a database, and it isn't complex enough to warrant using Flux. Its scope is limited.
 
 ## Application
 
